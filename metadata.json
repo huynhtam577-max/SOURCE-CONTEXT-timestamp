@@ -1,0 +1,5 @@
+{
+  "name": "SRT Context Matcher",
+  "description": "An app that matches a Source Context with an SRT file to generate a timeline.",
+  "requestFramePermissions": []
+}
